@@ -20,7 +20,7 @@ My quality assurance experience shapes how I work: understand the question, chec
 
 An end-to-end analysis of 149 customer complaints from a simulated poultry processing plant, covering database design, data cleaning, exploratory analysis and an interactive dashboard.
 
-[![Customer complaints dashboard](https://raw.githubusercontent.com/nosipholyanah/Customer-complaint-analysis/main/dashboards/dashboard_overview.png)](https://github.com/nosipholyanah/Customer-complaint-analysis)
+[![Customer complaints dashboard](https://raw.githubusercontent.com/nosipholyanah/Customer-complaint-analysis/main/Dashboards/dashboard_overview.png)](https://github.com/nosipholyanah/Customer-complaint-analysis)
 
 **What I found:**
 - Missing portions are the most frequent complaint (62%), but **Off product drives the cost**: it has the highest average claim and 10 of the 11 escalations.
@@ -65,7 +65,7 @@ An end-to-end analysis of 149 customer complaints from a simulated poultry proce
 I'm interested in connecting with people in data analytics, business intelligence and quality management.
 
 <p align="left">
-  <a href="YOUR-LINKEDIN-URL">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/nosipho-lyanah-sibanda-da/">LinkedIn</a> ·
   <a href="mailto:Nosipholyanah02@gmail.com">Email</a> ·
   <a href="https://github.com/nosipholyanah">GitHub</a>
 </p>
