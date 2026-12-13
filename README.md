@@ -27,7 +27,7 @@ An end-to-end analysis of 149 customer complaints from a simulated poultry proce
 - Escalated complaints are **7% of all complaints but about 25% of the rands claimed**.
 - Complaint volume was flat across three months, but the mix shifted towards small pieces and escalations.
 
-**Tools:** Excel, PostgreSQL, SQL, Python (Pandas, NumPy, Matplotlib), Jupyter Notebook/ Google Colab, Power BI
+**Tools:** Excel, PostgreSQL, SQL, Python (pandas, matplotlib), Jupyter Notebook, Power BI
 
 [View the project →](https://github.com/nosipholyanah/Customer-complaint-analysis)
 
@@ -43,32 +43,17 @@ An end-to-end analysis of 149 customer complaints from a simulated poultry proce
 
 **Quality & Process Improvement:** Statistical Process Control (SPC), Root Cause Analysis, Quality Management Systems, Quality Auditing
 
-**Used in my projects**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel">
-</p>
-
-**Quality and process improvement (professional experience):** Statistical Process Control · Quality Management Systems · Root Cause Analysis · Quality Auditing
-
 **Currently learning:** R, machine learning, statistical modelling, advanced SQL and Python
 
 ## 🎓 Education
 
 - **Postgraduate Diploma in Data Analytics**, Rosebank International (in progress)
-- **Advanced Diploma in Quality Management**, University of Johannesburg, *Cum Laude* (major: Quality and Quantitative Techniques: Statistics)
+- **Advanced Diploma in Quality Management**, University of Johannesburg, *Cum Laude* (major: Quantitative Techniques and Quality)
 - **Diploma in Management Services**, University of Johannesburg, *Cum Laude*
 
 ## 🌱 Currently Working On
 
 - A South African income and expenditure analysis
-- Developing practical data analytics projects to strengthen SQL, Python, Power BI and business data storytelling skills.
 
 ## 🤝 Let's Connect
 
