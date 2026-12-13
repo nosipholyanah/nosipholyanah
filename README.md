@@ -27,11 +27,21 @@ An end-to-end analysis of 149 customer complaints from a simulated poultry proce
 - Escalated complaints are **7% of all complaints but about 25% of the rands claimed**.
 - Complaint volume was flat across three months, but the mix shifted towards small pieces and escalations.
 
-**Tools:** PostgreSQL, SQL, Python (pandas, matplotlib), Jupyter / Google Colab, Power BI, Excel
+**Tools:** Excel, PostgreSQL, SQL, Python (Pandas, NumPy, Matplotlib), Jupyter Notebook/ Google Colab, Power BI
 
 [View the project →](https://github.com/nosipholyanah/Customer-complaint-analysis)
 
 ## 🛠️ Technical Skills
+
+**Data Analysis:** Excel, Python, Pandas, NumPy
+
+**Databases & Querying:** SQL, PostgreSQL
+
+**Data Visualisation:** Power BI, Matplotlib
+
+**Tools & Environments:** Jupyter Notebook, pgAdmin, GitHub
+
+**Quality & Process Improvement:** Statistical Process Control (SPC), Root Cause Analysis, Quality Management Systems, Quality Auditing
 
 **Used in my projects**
 
@@ -58,7 +68,7 @@ An end-to-end analysis of 149 customer complaints from a simulated poultry proce
 ## 🌱 Currently Working On
 
 - A South African income and expenditure analysis
-- Building more dashboards and data storytelling skills
+- Developing practical data analytics projects to strengthen SQL, Python, Power BI and business data storytelling skills.
 
 ## 🤝 Let's Connect
 
